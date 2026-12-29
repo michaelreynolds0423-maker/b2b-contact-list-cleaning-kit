@@ -1,0 +1,11 @@
+first_name,last_name,job_title,company,email,phone,country,source,last_checked,opt_out,status,notes
+Maya,Lindqvist,Chief Information Officer,Northfield Tools,maya.lindqvist@northfield.example,+1 415 555 0142,United States,Trade show 2026,2026-10-14,no,ready,Merged 2 rows
+Omar,Haddad,Procurement Manager,Bluewharf Logistics,omar.haddad@bluewharf.example,+44 20 7946 0018,United Kingdom,Website form,2026-11-03,yes,do_not_contact,Merged 2 rows; opt-out kept from the older row
+Grace,Okafor,Head of Finance,Tallgrass Foods,grace.okafor@tallgrass.example,+1 212 555 0117,United States,Referral,2026-09-30,no,ready,
+Daniel,Reyes,IT Director,Harbor Clinic Group,daniel.reyes@@harborclinic.example,+1 305 555 0163,United States,Trade show 2026,2026-10-14,no,check,Email has two @ signs; confirm the address
+Priya,Nair,Marketing Director,Copperline Software,priya.nair@copperline.example,+1 646 555 0129,United States,Website form,,no,check,Date 03/04/2026 could be March or April; confirm
+Tom,Becker,Operations Manager,Redbrook Packaging,info@redbrook.example,+44 20 7946 0055,United Kingdom,Company website,2026-11-12,no,check,Shared inbox; find a direct address
+Elena,Petrova,VP Sales,Summit Lane,elena.petrova@summitlane.example,+1 312 555 0188,United States,Referral,2024-05-09,no,check,Last checked more than 12 months ago
+Lucy,McDonald,HR Director,Fernhill Hotels,lucy.mcdonald@fernhill.example,+44 20 7946 0091,United Kingdom,Website form,2026-12-01,no,ready,
+Samuel,Ortiz,Plant Manager,Ironvale Parts,,+1 713 555 0174,United States,Trade show 2026,2026-10-14,no,check,Email missing
+Hannah,Weiss,Data Manager,Clearbay Energy,hannah.weiss@clearbay.example,+1 206 555 0136,United States,Referral,2026-11-25,no,ready,
